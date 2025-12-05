@@ -1,0 +1,9 @@
+h1,h2,h3{
+    color: red;
+    background-color: yellow;
+    text-align: right;
+}
+p{
+    margin-right: 10%;
+    margin-left: 10%;
+}
